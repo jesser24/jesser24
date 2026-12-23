@@ -2,7 +2,7 @@
 
 <img src="./assets/header.svg" width="100%" alt="Jesser Kachar : cybersécurité, DevSecOps, sécurité applicative. Alternance de 2 ans dès septembre 2027."/>
 
-<a href="www.linkedin.com/in/jesser-kachar-082630276"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/jesser-kachar-082630276"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:jesserkachar@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/jesser24/Certifications"><img src="https://img.shields.io/badge/Certifications-0B1220?style=for-the-badge&logo=paloaltonetworks&logoColor=white" alt="Certifications"/></a>
 
