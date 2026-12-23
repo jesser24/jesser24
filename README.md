@@ -1,8 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=230&text=Jesser&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Cybers%C3%A9curit%C3%A9%20%E2%80%A2%20Full-Stack&descSize=19&descAlignY=58" width="100%" alt="Jesser, cybersécurité et full-stack"/>
+<img src="./assets/header.svg" width="100%" alt="Jesser : cybersécurité et développement full-stack. React, Node.js, TypeScript, Python, Rust."/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=0EA5E9&center=true&vCenter=true&width=640&lines=Cybersecurity+%2B+Full-stack+development;React+%E2%80%A2+Node.js+%E2%80%A2+Python+%E2%80%A2+Rust;Palo+Alto+Networks+certifications" alt="Cybersécurité et développement full-stack"/>
+<br/>
+
+<a href="#-projets-principaux"><img src="https://img.shields.io/badge/Projets-0EA5E9?style=for-the-badge" alt="Projets"/></a>
+<a href="https://github.com/jesser24/Certifications"><img src="https://img.shields.io/badge/Certifications-0B1220?style=for-the-badge&logo=paloaltonetworks&logoColor=white" alt="Certifications"/></a>
 
 </div>
 
@@ -12,12 +15,15 @@
 <img src="https://skillicons.dev/icons?i=js,ts,python,rust,html,css,react,nodejs,express,mysql,vite,tauri,git,github&perline=7" alt="JavaScript, TypeScript, Python, Rust, HTML, CSS, React, Node.js, Express, MySQL, Vite, Tauri, Git, GitHub"/>
 </div>
 
-## 🏅 Certifications Palo Alto Networks
+## 🏅 Certifications
 
-- Cybersecurity Apprentice
-- Cybersecurity Practitioner
+<div align="center">
 
-[Voir les certificats](https://github.com/jesser24/Certifications)
+| Palo Alto Networks | Palo Alto Networks |
+|:---:|:---:|
+| 🛡️ **Cybersecurity Apprentice** | 🔐 **Cybersecurity Practitioner** |
+
+</div>
 
 ## 🚀 Projets principaux
 
@@ -68,7 +74,9 @@ Plateforme pédagogique full-stack avec espaces admin, professeur et étudiant.
 </tr>
 </table>
 
-## 🧩 Autres projets
+<details>
+<summary><b>🧩 Autres projets (cliquer pour afficher)</b></summary>
+<br/>
 
 <table>
 <tr>
@@ -117,4 +125,5 @@ Site de présentation du projet InnoWave.
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=120&section=footer" width="100%" alt=""/>
+
+</details>
