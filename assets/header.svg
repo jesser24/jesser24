@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<style>.l{opacity:0;animation:a .5s forwards}.c{animation:b 1s steps(1) infinite}@keyframes a{to{opacity:1}}@keyframes b{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.l{opacity:1;animation:none}.c{animation:none}}</style>
+<rect width="900" height="300" rx="16" fill="#0b1220"/>
+<rect x=".5" y=".5" width="899" height="299" rx="16" fill="none" stroke="#1e3a5f"/>
+<circle cx="28" cy="26" r="6" fill="#ff5f56"/><circle cx="48" cy="26" r="6" fill="#ffbd2e"/><circle cx="68" cy="26" r="6" fill="#27c93f"/>
+<text x="450" y="31" text-anchor="middle" font-size="13" fill="#64748b">jesser24@github: ~</text>
+<path d="M0 50H900" stroke="#1e3a5f"/>
+<g font-size="17" fill="#94a3b8">
+<text class="l" x="40" y="88" style="animation-delay:.2s"><tspan fill="#22d3ee">$</tspan> whoami</text>
+<text class="l" x="40" y="143" font-size="46" font-weight="700" fill="#f8fafc" style="animation-delay:.7s">Jesser</text>
+<text class="l" x="40" y="181" font-size="20" fill="#38bdf8" style="animation-delay:1.1s">Cybersécurité • Développement Full-Stack</text>
+<text class="l" x="40" y="225" style="animation-delay:1.7s"><tspan fill="#22d3ee">$</tspan> cat stack.txt</text>
+<text class="l" x="40" y="260" fill="#e2e8f0" style="animation-delay:2.2s">React · Node.js · TypeScript · Python · Rust <tspan class="c" fill="#22d3ee">▋</tspan></text>
+</g></svg>
