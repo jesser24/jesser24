@@ -1,29 +1,47 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Jesser : cybersécurité et développement full-stack. React, Node.js, TypeScript, Python, Rust."/>
+<img src="./assets/header.svg" width="100%" alt="Jesser Kachar : cybersécurité, DevSecOps, sécurité applicative. Alternance de 2 ans dès septembre 2027."/>
 
-<br/>
-
-<a href="#-projets-principaux"><img src="https://img.shields.io/badge/Projets-0EA5E9?style=for-the-badge" alt="Projets"/></a>
+<a href="https://linkedin.com/in/jesserkachar-082630276"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:jesserkachar@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/jesser24/Certifications"><img src="https://img.shields.io/badge/Certifications-0B1220?style=for-the-badge&logo=paloaltonetworks&logoColor=white" alt="Certifications"/></a>
 
 </div>
 
-## 🛠️ Technologies
+## 👋 À propos
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,python,rust,html,css,react,nodejs,express,mysql,vite,tauri,git,github&perline=7" alt="JavaScript, TypeScript, Python, Rust, HTML, CSS, React, Node.js, Express, MySQL, Vite, Tauri, Git, GitHub"/>
-</div>
+Étudiant ingénieur en **spécialisation cybersécurité à l’ESIEA (Paris)**, orienté **sécurité applicative et DevSecOps**. Je conçois des applications en intégrant la sécurité dès la conception et j’automatise les contrôles.
 
-## 🏅 Certifications
+> 🎯 **Je recherche une alternance de 2 ans à partir de septembre 2027.**
 
-<div align="center">
+## 🧰 Compétences
 
-| Palo Alto Networks | Palo Alto Networks |
-|:---:|:---:|
-| 🛡️ **Cybersecurity Apprentice** | 🔐 **Cybersecurity Practitioner** |
+<table>
+<tr><td width="28%"><b>🛡️ Sécurité applicative</b></td><td>`OWASP Top 10` `OWASP ASVS` `Secure SDLC` `API Security` `JWT` `OAuth2` `RBAC`</td></tr>
+<tr><td><b>🔎 Détection et analyse</b></td><td>`Burp Suite` `OWASP ZAP` `Nmap` `Wireshark` `OpenVAS` `Trivy` `SonarQube` `Wazuh` `ELK Stack`</td></tr>
+<tr><td><b>⚙️ DevSecOps et cloud</b></td><td><img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,gitlab,aws,cloudflare,nginx" alt="Docker, Kubernetes, GitHub Actions, GitLab CI/CD, AWS, Cloudflare, Nginx"/></td></tr>
+<tr><td><b>💻 Développement</b></td><td><img src="https://skillicons.dev/icons?i=python,java,js,nodejs,express,react,postgres,mongodb,mysql" alt="Python, Java, JavaScript, Node.js, Express, React, PostgreSQL, MongoDB, MySQL"/></td></tr>
+<tr><td><b>🐧 Systèmes</b></td><td><img src="https://skillicons.dev/icons?i=linux,bash,git,github" alt="Linux, Bash, Git, GitHub"/></td></tr>
+</table>
 
-</div>
+## 🧪 Laboratoires cybersécurité
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ☸️ Kubernetes et DevSecOps
+Plateforme Kubernetes sécurisée : GitOps, Infrastructure as Code, contrôle des vulnérabilités des conteneurs et politiques de sécurité.
+
+</td>
+<td width="50%" valign="top">
+
+### 🪟 Active Directory
+Environnement Active Directory : gestion des identités, durcissement, audit de sécurité et analyse des privilèges.
+
+</td>
+</tr>
+</table>
 
 ## 🚀 Projets principaux
 
@@ -127,3 +145,19 @@ Site de présentation du projet InnoWave.
 
 
 </details>
+
+## 🎓 Parcours
+
+| Période | Formation |
+|---|---|
+| 2026 – 2029 | **Cycle ingénieur, spécialisation cybersécurité**, ESIEA, Paris |
+| 2024 – 2026 | Classe préparatoire intégrée, ECAM-EPMI, Cergy |
+| 2023 – 2024 | Baccalauréat mathématiques, Tunisie |
+
+## 🏅 Certifications et langues
+
+- **Palo Alto Networks** : Certified Cybersecurity Apprentice et Practitioner
+- **Certiprof** : AI Foundation Microcredential (AIFM)
+- **Langues** : français courant, anglais courant (TOEIC 975/990), arabe (langue maternelle)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=120&section=footer" width="100%" alt=""/>
