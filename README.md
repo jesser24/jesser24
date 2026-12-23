@@ -8,89 +8,62 @@
 
 </div>
 
-## 👋 À propos
+<p align="center">Étudiant ingénieur à l’<b>ESIEA Paris</b>. Je conçois des applications et j’intègre la sécurité dès le départ.</p>
 
-Étudiant ingénieur en **spécialisation cybersécurité à l’ESIEA (Paris)**, orienté **sécurité applicative et DevSecOps**. Je conçois des applications en intégrant la sécurité dès la conception et j’automatise les contrôles.
-
-> 🎯 **Je recherche une alternance de 2 ans à partir de septembre 2027.**
-
-## 🧰 Compétences
-
-<table>
-<tr><td width="28%"><b>🛡️ Sécurité applicative</b></td><td>`OWASP Top 10` `OWASP ASVS` `Secure SDLC` `API Security` `JWT` `OAuth2` `RBAC`</td></tr>
-<tr><td><b>🔎 Détection et analyse</b></td><td>`Burp Suite` `OWASP ZAP` `Nmap` `Wireshark` `OpenVAS` `Trivy` `SonarQube` `Wazuh` `ELK Stack`</td></tr>
-<tr><td><b>⚙️ DevSecOps et cloud</b></td><td><img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,gitlab,aws,cloudflare,nginx" alt="Docker, Kubernetes, GitHub Actions, GitLab CI/CD, AWS, Cloudflare, Nginx"/></td></tr>
-<tr><td><b>💻 Développement</b></td><td><img src="https://skillicons.dev/icons?i=python,java,js,nodejs,express,react,postgres,mongodb,mysql" alt="Python, Java, JavaScript, Node.js, Express, React, PostgreSQL, MongoDB, MySQL"/></td></tr>
-<tr><td><b>🐧 Systèmes</b></td><td><img src="https://skillicons.dev/icons?i=linux,bash,git,github" alt="Linux, Bash, Git, GitHub"/></td></tr>
-</table>
-
-## 🧪 Laboratoires cybersécurité
+## 🚀 Projets à la une
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### ☸️ Kubernetes et DevSecOps
-Plateforme Kubernetes sécurisée : GitOps, Infrastructure as Code, contrôle des vulnérabilités des conteneurs et politiques de sécurité.
-
+<h3>🛡️ CyberReport</h3>
+<p>Signalement et suivi des incidents informatiques en entreprise.</p>
+<p><sub>Node.js · Express · MySQL</sub></p>
+<p><a href="https://github.com/jesser24/CyberReport"><b>Code →</b></a> &nbsp;·&nbsp; <a href="https://www.cyberreport.fr/"><b>Démo →</b></a></p>
 </td>
 <td width="50%" valign="top">
-
-### 🪟 Active Directory
-Environnement Active Directory : gestion des identités, durcissement, audit de sécurité et analyse des privilèges.
-
-</td>
-</tr>
-</table>
-
-## 🚀 Projets principaux
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ CyberReport
-Déclaration, suivi et administration d’incidents informatiques en entreprise.
-
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-
-[![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/jesser24/CyberReport) [![Site](https://img.shields.io/badge/Voir_le_site-0EA5E9?style=flat-square)](https://www.cyberreport.fr/)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 RenewMargin
-Simule la marge restante quand le renouvellement d’un certificat TLS échoue, utilisable en CI.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-
-[![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/jesser24/RenewMargin)
-
+<h3>🔐 RenewMargin</h3>
+<p>Mesure la marge restante quand un renouvellement TLS échoue.</p>
+<p><sub>Python · CI</sub></p>
+<p><a href="https://github.com/jesser24/RenewMargin"><b>Code →</b></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 📌 MyPinboard
-Application de bureau construite avec Tauri.
-
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/> <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri"/>
-
-[![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/jesser24/MyPinboard)
-
+<h3>📌 MyPinboard</h3>
+<p>Application de bureau légère construite avec Tauri.</p>
+<p><sub>TypeScript · Rust</sub></p>
+<p><a href="https://github.com/jesser24/MyPinboard"><b>Code →</b></a></p>
 </td>
 <td width="50%" valign="top">
-
-### 📚 EPMI Ressources
-Plateforme pédagogique full-stack avec espaces admin, professeur et étudiant.
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-
-[![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/jesser24/EPMI-Ressources) [![Site](https://img.shields.io/badge/Voir_le_site-0EA5E9?style=flat-square)](https://epmi-ressources.onrender.com/)
-
+<h3>📚 EPMI Ressources</h3>
+<p>Plateforme pédagogique avec trois espaces selon le rôle.</p>
+<p><sub>React · Node.js</sub></p>
+<p><a href="https://github.com/jesser24/EPMI-Ressources"><b>Code →</b></a> &nbsp;·&nbsp; <a href="https://epmi-ressources.onrender.com/"><b>Démo →</b></a></p>
 </td>
 </tr>
 </table>
+
+## 🧰 Boîte à outils
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,rust,react,nodejs,postgres,mysql,docker,kubernetes,githubactions,aws,cloudflare,nginx,linux,bash&perline=8" alt="Python, JavaScript, TypeScript, Rust, React, Node.js, PostgreSQL, MySQL, Docker, Kubernetes, GitHub Actions, AWS, Cloudflare, Nginx, Linux, Bash"/>
+
+**Sécurité :** OWASP · Burp Suite · Nmap · Wireshark · Trivy · Wazuh
+
+</div>
+
+## 🧪 En laboratoire
+
+- **Kubernetes et DevSecOps :** GitOps, Infrastructure as Code, scan des conteneurs.
+- **Active Directory :** gestion des identités, durcissement, audit des privilèges.
+
+<div align="center">
+
+🏅 Palo Alto Networks : Cybersecurity Apprentice et Practitioner<br/>
+🌍 Français · English (TOEIC 975) · العربية
+
+</div>
 
 <details>
 <summary><b>🧩 Autres projets (cliquer pour afficher)</b></summary>
